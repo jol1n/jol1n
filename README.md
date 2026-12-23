@@ -1,8 +1,9 @@
 <h1 align="center">Hi, I'm Jeff Collins 👋</h1>
 <h3 align="center">Cybersecurity Generalist | Security Operations, AI Security &amp; GRC</h3>
 <p align="center">
+  Splunk · Microsoft Sentinel · Wireshark · Python · LangChain<br>
   Missouri Western State University · B.S. in Cybersecurity · Expected May 2027<br>
-  St. Joseph, Missouri · Open to SOC Analyst and Security Analyst roles
+  📍 St. Joseph, Missouri
 </p>
 <p align="center">
 <img src="assets/skills/comptia-security-plus.svg" alt="CompTIA Security+" height="29">
@@ -13,12 +14,20 @@
 
 ## 🚀 About Me
 
-I'm a cybersecurity student who likes figuring out why an alert fired and what should happen next. In one of my projects, an AI model flagged a legitimate payment receipt as phishing. That got me thinking about how much authority an email agent should have when the model gets a decision wrong.
+I'm a cybersecurity student who likes digging into alerts, figuring out what happened and deciding what to do next. I also build software, which gives me a chance to think about security from both sides of an application.
 
-- 🛡️ **Security operations** · I write and tune detection rules for suspicious account activity and system changes.
-- 🤖 **AI security** · I test what agents can access, which tools they can use and when they need human approval.
-- 📋 **Governance, risk and compliance** · I use Python to organize audit evidence and flag gaps for review.
-- 🎮 **Software development** · I’m building Offmeta, a daily gaming trivia game with seven questions and a scoring system that rewards uncommon answers.
+- 🛡️ **Security operations** · I work with Windows logs and SIEM rules to distinguish suspicious activity from routine changes.
+- 🤖 **AI security** · I test what agents can access and which actions should require a person's approval.
+- 📋 **Governance, risk and compliance** · I use Python to organize audit evidence and identify gaps for review.
+- 🎮 **Outside the lab** · I’m building Offmeta, a daily trivia game for casual and competitive gamers.
+
+### 💡 What got me interested in AI security
+
+During an independent study, I tested a model on 20 synthetic emails. It classified 17 correctly. One mistake stuck with me. The model flagged a legitimate payment receipt as phishing.
+
+What if the model could also move that receipt out of someone’s inbox? That question led me to test how an email agent handles permissions, approvals and requests outside its assigned task.
+
+---
 
 ## 💻 Tech Stack
 
@@ -59,73 +68,28 @@ I'm a cybersecurity student who likes figuring out why an alert fired and what s
 ## 🏆 Featured Projects
 
 ### 🤖 AI Agent Security Testing
+**Python · LangChain · pytest · Docker**
 
-**Tools** · Python · LangChain · pytest · Docker · OWASP
-
-I tested a tool-using agent for prompt injection, sensitive data exposure and excessive permissions. In a separate email simulation, I checked whether the agent could act on a message outside its assignment or reuse an analyst's approval.
-
-- **12 of 12 simulated requests** matched the expected decisions. The policy allowed four, held three for review and blocked five.
-- The agent could open a ticket for the flagged receipt. Moving it out of the inbox required one-time approval.
+I tested an agent for prompt injection and unauthorized tool use. In a companion simulation, I checked **12 tool requests**. The agent could flag a message on its own, but quarantining it required a one-time analyst approval.
 
 ---
 
 ### 🛡️ SIEM Detection and Alert Tuning
+**Splunk · Microsoft Sentinel · Sysmon · MITRE ATT&CK**
 
-**Tools** · Splunk · Microsoft Sentinel · Sysmon · MITRE ATT&CK
-
-I compared three ways to handle activity from a deployment account. Ignoring the account entirely hid a change to the local administrators group.
-
-- In an **eight-event replay**, the broad exception missed three events that needed investigation.
-- Limiting the exception to approved service installations removed two false alarms and kept **all five relevant alerts**.
+In an eight-event simulation, ignoring a deployment account hid three events that needed investigation. I narrowed the exception to approved installations and kept **all five relevant alerts** while removing two false alarms.
 
 ---
-
-### 🌐 Network Segmentation Lab
-
-**Tools** · Cisco Packet Tracer · Wireshark · pfSense · VirtualBox
-
-I divided a simulated network into VLANs, configured firewall rules and checked traffic in Wireshark. In the companion example, staff can reach the internal portal over HTTPS while guest devices stay isolated.
-
-- An offline model matched **all eight expected connection decisions**.
-- The checks covered both the source network and the destination port, including a staff connection over HTTP that the policy denied.
-
----
-
-### 📋 AI-Assisted GRC Audit Preparation
-
-**Tools** · Python · LangChain · REST APIs · NIST CSF 2.0 · SOC 2
-
-I built a prototype to gather evidence for selected controls and prepare follow-up notes for a reviewer.
-
-- A Python check flagged **three of five sample records** for follow-up. One document was missing, one was outdated and one had no date.
-- The remaining records still needed a person to check coverage, exceptions and sign-off.
-
----
-
-## 🔬 Research & Other Projects
-
-### 📧 Generative AI Phishing Detection
-
-**Independent study** · Python · OpenAI API · Fall 2026
-
-I compared model predictions with an answer key for 10 phishing emails and 10 legitimate emails. The model missed two phishing emails disguised as an overdue invoice and a shared document. Its one false alarm was the receipt that inspired my agent security lab.
-
-| Accuracy | Precision | Recall | F1 score |
-|:---:|:---:|:---:|:---:|
-| **85.00%** | **88.89%** | **80.00%** | **84.21%** |
-
-The dataset contained 20 synthetic messages. One more missed phishing email would have lowered recall by ten percentage points.
-
-### 📱 Mobile Forensics with Cellebrite
-
-I used Cellebrite UFED Reader in a university lab to review an existing extraction. I compared timestamps, call direction and duration to distinguish the latest call attempt from the last answered call. I also reviewed message context and photo metadata.
 
 ### 🎮 Offmeta
+**JavaScript · Answer matching · Game design**
 
-I worked on answer matching and scoring for a JavaScript trivia game. Spelling suggestions appear after a player submits a guess, so hints don’t give away answers. A broad answer can earn credit without receiving the score reserved for a rare variant.
+I designed a daily round of seven gaming questions where uncommon answers earn more points. One of the trickiest parts was making spelling help fair. Suggestions appear only after a player submits a guess, so the game can help with typos without giving away an answer.
 
 ---
 
 ## 🎯 Current Focus
 
-I’m looking for an entry-level SOC or security analyst role. I’m particularly interested in tuning detections for service accounts and deciding which actions an AI agent can safely take on its own.
+I’m exploring how to tune alerts for service accounts, test AI agent permissions and automate the repetitive parts of audit preparation.
+
+<p align="center"><strong>Open to entry-level SOC Analyst and Security Analyst roles</strong></p>
