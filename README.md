@@ -47,7 +47,6 @@ I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. My 
 
 <a href="https://www.nist.gov/cyberframework"><img src="assets/skills/nist-csf-2-0.svg" alt="NIST CSF 2.0" height="29"></a>
 <a href="https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"><img src="assets/skills/soc-2.svg" alt="SOC 2" height="29"></a>
-<a href="https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"><img src="assets/skills/active-directory.svg" alt="Active Directory" height="29"></a>
 <a href="https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"><img src="assets/skills/entra-id.svg" alt="Entra ID" height="29"></a>
 
 ### Systems & Automation
