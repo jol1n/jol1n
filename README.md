@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Jeff Collins 👋</h1>
-<h3 align="center">Cybersecurity Generalist | Security Operations, AI Security &amp; GRC</h3>
+<h3 align="center">Cybersecurity Generalist | Security & Network Operations, AI Security &amp; GRC</h3>
 <p align="center">
   Splunk · Microsoft Sentinel · Wireshark · Python · LangChain<br>
   Missouri Western State University · B.S. in Cybersecurity · Expected May 2027
