@@ -13,14 +13,14 @@
 
 ## 🚀 About Me
 
-I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. My projects focus on improving threat detection, securing AI agents, and automating audit preparation for governance, risk, and compliance (GRC) teams.
+I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. My work in security operations, AI security, and governance, risk, and compliance (GRC) focuses on how analysts investigate alerts, enforce access controls, and verify that safeguards work.
 
 📍 Based in **Kansas City, Missouri** with full work rights.
 
 ### 💡 What Makes My Profile Different
 
-- 🧪 **Hands-on lab work at Missouri Western State University** · I’ve analyzed network traffic in Wireshark and used Cellebrite UFED Reader to interpret call logs, messages and image metadata.
-- 🤖 **Agentic AI and AI security practices** · I test whether prompt injection can lead an agent to expose sensitive data or use tools beyond its permissions. I also check when the agent should pause for human approval.
+- 🧪 **Hands-on lab work at Missouri Western State University** · I’ve used Wireshark to check traffic between VLANs and Cellebrite UFED Reader to interpret call logs, messages, and image metadata.
+- 🤖 **Agentic AI and AI security practices** · I test whether prompt injection can lead an agent to expose sensitive data or use tools beyond its permissions. I check that an approval applies only to the intended action and message.
 - 🔎 **From research to testing** · In my independent study, a model correctly classified 17 of 20 synthetic emails but flagged a legitimate receipt as phishing. That false alarm led me to test whether an email agent could quarantine a message without an analyst’s approval.
 
 ---
@@ -86,6 +86,6 @@ I built a prototype AI agent to collect audit evidence for selected security con
 
 ## 🎯 Current Focus
 
-I’m exploring how to tune alerts for service accounts, test AI agent permissions and automate the repetitive parts of audit preparation.
+I’m exploring how to document an AI agent’s decisions so an analyst can trace an action back to the original alert, the permission check, and any human approval.
 
-<p align="center"><strong>Open to entry-level SOC Analyst and Security Analyst roles</strong></p>
+<p align="center"><strong>Open to internships and entry-level roles in security operations, GRC, and AI security</strong></p>
