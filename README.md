@@ -2,8 +2,7 @@
 <h3 align="center">Cybersecurity Generalist | Security Operations, AI Security &amp; GRC</h3>
 <p align="center">
   Splunk · Microsoft Sentinel · Wireshark · Python · LangChain<br>
-  Missouri Western State University · B.S. in Cybersecurity · Expected May 2027<br>
-  📍 St. Joseph, Missouri
+  Missouri Western State University · B.S. in Cybersecurity · Expected May 2027
 </p>
 <p align="center">
 <img src="assets/skills/comptia-security-plus.svg" alt="CompTIA Security+" height="29">
@@ -14,18 +13,15 @@
 
 ## 🚀 About Me
 
-I'm a cybersecurity student who likes digging into alerts, figuring out what happened and deciding what to do next. I also build software, which gives me a chance to think about security from both sides of an application.
+I'm a cybersecurity student at Missouri Western State University. I like digging into alerts, figuring out what happened and deciding what to do next. My projects combine security operations, AI security and governance, risk and compliance (GRC).
 
-- 🛡️ **Security operations** · I work with Windows logs and SIEM rules to distinguish suspicious activity from routine changes.
-- 🤖 **AI security** · I test what agents can access and which actions should require a person's approval.
-- 📋 **Governance, risk and compliance** · I use Python to organize audit evidence and identify gaps for review.
-- 🎮 **Outside the lab** · I’m building Offmeta, a daily trivia game for casual and competitive gamers.
+📍 Based in **Kansas City, Missouri** with full work rights.
 
-### 💡 What got me interested in AI security
+### 💡 What Makes My Profile Different
 
-During an independent study, I tested a model on 20 synthetic emails. It classified 17 correctly. One mistake stuck with me. The model flagged a legitimate payment receipt as phishing.
-
-What if the model could also move that receipt out of someone’s inbox? That question led me to test how an email agent handles permissions, approvals and requests outside its assigned task.
+- 🧪 **Hands-on lab work at Missouri Western State University** · I’ve analyzed network traffic in Wireshark and used Cellebrite UFED Reader to interpret call logs, messages and image metadata.
+- 🤖 **Agentic AI and AI security practices** · I test whether prompt injection can lead an agent to expose sensitive data or use tools beyond its permissions. I also check when the agent should pause for human approval.
+- 🔎 **From research to testing** · In my independent study, a model correctly classified 17 of 20 synthetic emails but flagged a legitimate receipt as phishing. That false alarm led me to test whether an email agent could quarantine a message without an analyst’s approval.
 
 ---
 
@@ -81,10 +77,10 @@ In an eight-event simulation, ignoring a deployment account hid three events tha
 
 ---
 
-### 🎮 Offmeta
-**JavaScript · Answer matching · Game design**
+### 📋 AI-Assisted GRC Audit Preparation
+**Python · LangChain · REST APIs · NIST CSF 2.0 · SOC 2**
 
-I designed a daily round of seven gaming questions where uncommon answers earn more points. One of the trickiest parts was making spelling help fair. Suggestions appear only after a player submits a guess, so the game can help with typos without giving away an answer.
+I built a prototype AI agent to collect audit evidence for selected security controls. In a separate Python exercise, **three of five sample records** needed follow-up. One document was missing, one was outdated and one had no date. The reviewer could then focus on those gaps before assessing the controls.
 
 ---
 
