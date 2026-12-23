@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+.venv/
+*.key
+*.pem
+*.ufdr
+*.ufd
+*.pcap*
+*.evtx
+private/
+Thumbs.db
+.DS_Store
