@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="29" viewBox="0 0 132 29"><title>MITRE ATT&amp;CK</title>
+<rect width="132" height="29" rx="4" fill="#872945"/>
+<path d="M9 3H15V9H9Z M3 16H9V22H3Z M15 16H21V22H15Z M12 9V12 M6 16V12H18V16" transform="translate(8.5 6.7) scale(.65)" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="31" y="18.7" font-family="Arial, sans-serif" font-size="11" letter-spacing=".65" font-weight="700" fill="#fff">MITRE ATT&amp;CK</text></svg>
