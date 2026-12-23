@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-I'm a cybersecurity student at Missouri Western State University. I like digging into alerts, figuring out what happened and deciding what to do next. My projects combine security operations, AI security and governance, risk and compliance (GRC).
+I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. My projects focus on improving threat detection, securing AI agents, and automating audit preparation for governance, risk, and compliance (GRC) teams.
 
 📍 Based in **Kansas City, Missouri** with full work rights.
 
@@ -29,35 +29,35 @@ I'm a cybersecurity student at Missouri Western State University. I like digging
 
 ### Security Operations & Networking
 
-<img src="assets/skills/splunk.svg" alt="Splunk" height="29">
-<img src="assets/skills/microsoft-sentinel.svg" alt="Microsoft Sentinel" height="29">
-<img src="assets/skills/sysmon.svg" alt="Sysmon" height="29">
-<img src="assets/skills/wireshark.svg" alt="Wireshark" height="29">
-<img src="assets/skills/mitre-att-ck.svg" alt="MITRE ATT&amp;CK" height="29">
+<a href="https://www.splunk.com/"><img src="assets/skills/splunk.svg" alt="Splunk" height="29"></a>
+<a href="https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel-siem"><img src="assets/skills/microsoft-sentinel.svg" alt="Microsoft Sentinel" height="29"></a>
+<a href="https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon"><img src="assets/skills/sysmon.svg" alt="Sysmon" height="29"></a>
+<a href="https://www.wireshark.org/"><img src="assets/skills/wireshark.svg" alt="Wireshark" height="29"></a>
+<a href="https://attack.mitre.org/"><img src="assets/skills/mitre-att-ck.svg" alt="MITRE ATT&amp;CK" height="29"></a>
 
 ### AI Security & Testing
 
-<img src="assets/skills/python.svg" alt="Python" height="29">
-<img src="assets/skills/langchain.svg" alt="LangChain" height="29">
-<img src="assets/skills/promptfoo.svg" alt="Promptfoo" height="29">
-<img src="assets/skills/pytest.svg" alt="pytest" height="29">
-<img src="assets/skills/owasp.svg" alt="OWASP" height="29">
+<a href="https://www.python.org/"><img src="assets/skills/python.svg" alt="Python" height="29"></a>
+<a href="https://www.langchain.com/langchain"><img src="assets/skills/langchain.svg" alt="LangChain" height="29"></a>
+<a href="https://www.promptfoo.dev/"><img src="assets/skills/promptfoo.svg" alt="Promptfoo" height="29"></a>
+<a href="https://docs.pytest.org/en/stable/"><img src="assets/skills/pytest.svg" alt="pytest" height="29"></a>
+<a href="https://owasp.org/"><img src="assets/skills/owasp.svg" alt="OWASP" height="29"></a>
 
 ### Governance, Risk & Identity
 
-<img src="assets/skills/nist-csf-2-0.svg" alt="NIST CSF 2.0" height="29">
-<img src="assets/skills/soc-2.svg" alt="SOC 2" height="29">
-<img src="assets/skills/active-directory.svg" alt="Active Directory" height="29">
-<img src="assets/skills/entra-id.svg" alt="Entra ID" height="29">
+<a href="https://www.nist.gov/cyberframework"><img src="assets/skills/nist-csf-2-0.svg" alt="NIST CSF 2.0" height="29"></a>
+<a href="https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"><img src="assets/skills/soc-2.svg" alt="SOC 2" height="29"></a>
+<a href="https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"><img src="assets/skills/active-directory.svg" alt="Active Directory" height="29"></a>
+<a href="https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"><img src="assets/skills/entra-id.svg" alt="Entra ID" height="29"></a>
 
 ### Systems & Automation
 
-<img src="assets/skills/linux.svg" alt="Linux" height="29">
-<img src="assets/skills/windows.svg" alt="Windows" height="29">
-<img src="assets/skills/docker.svg" alt="Docker" height="29">
-<img src="assets/skills/powershell.svg" alt="PowerShell" height="29">
-<img src="assets/skills/sql.svg" alt="SQL" height="29">
-<img src="assets/skills/rest-apis.svg" alt="REST APIs" height="29">
+<a href="https://www.kernel.org/"><img src="assets/skills/linux.svg" alt="Linux" height="29"></a>
+<a href="https://www.microsoft.com/en-us/windows/"><img src="assets/skills/windows.svg" alt="Windows" height="29"></a>
+<a href="https://www.docker.com/"><img src="assets/skills/docker.svg" alt="Docker" height="29"></a>
+<a href="https://learn.microsoft.com/en-us/powershell/"><img src="assets/skills/powershell.svg" alt="PowerShell" height="29"></a>
+<a href="https://www.iso.org/standard/76583.html"><img src="assets/skills/sql.svg" alt="SQL" height="29"></a>
+<a href="https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"><img src="assets/skills/rest-apis.svg" alt="REST APIs" height="29"></a>
 
 ---
 
