@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. My strongest areas are networking and security operations. I use Security Onion to monitor network activity, pfSense to manage firewall rules, and SIEM tools to investigate alerts.
+I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. My strongest areas are networking and security operations. I apply what I learn in the classroom to a network I manage at home.
 
 My other projects explore AI agent permissions and the role of evidence in governance, risk, and compliance (GRC).
 
@@ -73,6 +73,13 @@ Introductory familiarity through coursework and labs.
 
 ## 🏆 Featured Projects
 
+### 🏠 Personal Network Security & Monitoring
+**pfSense · Security Onion · SIEM**  ·  *Ongoing*
+
+On my personal network, I manage firewall rules with pfSense, monitor traffic with Security Onion, and use SIEM tools to investigate alerts. This gives me a working environment to study how firewall decisions relate to the activity I see in network logs.
+
+---
+
 ### 🌐 Network Segmentation Lab
 **pfSense · Wireshark · VLANs**
 
@@ -103,6 +110,6 @@ I used Python to flag **three of five fictional records** for follow-up. One lac
 
 ## 🎯 Current Focus
 
-I’m studying how analysts can audit AI-assisted email triage. My goal is to document how each proposed action relates to the original alert, which permissions apply, and when an analyst’s approval is required.
+I’m refining my approach to network monitoring and alert triage. I focus on identifying unusual traffic patterns, verifying alerts against firewall logs, and documenting the evidence behind each investigation.
 
 <p align="center"><strong>Open to internships and entry-level roles in network security, security operations, GRC, and AI security</strong></p>
