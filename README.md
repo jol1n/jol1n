@@ -85,6 +85,6 @@ I built a prototype AI agent to collect audit evidence for selected security con
 
 ## 🎯 Current Focus
 
-I’m exploring how to document an AI agent’s decisions so an analyst can trace an action back to the original alert, the permission check, and any human approval.
+I’m studying how analysts can audit AI-assisted email triage. My goal is to document how each proposed action relates to the original alert, which permissions apply, and when an analyst’s approval is required.
 
 <p align="center"><strong>Open to internships and entry-level roles in security operations, GRC, and AI security</strong></p>
