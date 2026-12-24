@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Jeff Collins 👋</h1>
 <h3 align="center">Cybersecurity Generalist | Security & Network Operations, AI Security &amp; GRC</h3>
 <p align="center">
-  Security Onion · pfSense · Wireshark · Splunk · Microsoft Sentinel<br>
+  pfSense · Wazuh · Security Onion · Wireshark · Splunk · Microsoft Sentinel<br>
   Missouri Western State University · B.S. in Cybersecurity · Expected May 2027
 </p>
 <p align="center">
@@ -37,6 +37,7 @@ My other projects explore AI agent permissions and the role of evidence in gover
 
 ### SIEM & Log Analysis
 
+<a href="https://wazuh.com/"><img src="assets/skills/wazuh.svg" alt="Wazuh" height="29"></a>
 <a href="https://www.splunk.com/"><img src="assets/skills/splunk.svg" alt="Splunk" height="29"></a>
 <a href="https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel-siem"><img src="assets/skills/microsoft-sentinel.svg" alt="Microsoft Sentinel" height="29"></a>
 <a href="https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon"><img src="assets/skills/sysmon.svg" alt="Sysmon" height="29"></a>
@@ -74,9 +75,9 @@ Introductory familiarity through coursework and labs.
 ## 🏆 Featured Projects
 
 ### 🏠 Personal Network Security & Monitoring
-**pfSense · Security Onion · SIEM**  ·  *Ongoing*
+**pfSense · Wazuh · Syslog · Security Onion** · *Ongoing*
 
-On my personal network, I manage firewall rules with pfSense, monitor traffic with Security Onion, and use SIEM tools to investigate alerts. This gives me a working environment to study how firewall decisions relate to the activity I see in network logs.
+I use pfSense as my primary router and firewall to manage traffic between network segments. I forward firewall, DHCP, VPN, and system logs to Wazuh over Syslog. I use the Wazuh dashboard to investigate alerts and Security Onion to review related network traffic.
 
 ---
 
