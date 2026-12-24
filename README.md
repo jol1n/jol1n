@@ -13,16 +13,16 @@
 
 ## 🚀 About Me
 
-I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. My strongest areas are networking and security operations. I apply what I learn in the classroom to a network I manage at home.
+I’m pursuing a B.S. in Cybersecurity at Missouri Western State University. I focus on networking and security operations, both in class and on the network I manage at home.
 
-My other projects explore AI agent permissions and the role of evidence in governance, risk, and compliance (GRC).
+My other projects explore AI agent permissions and evidence review for governance, risk, and compliance (GRC).
 
 📍 Based in **Kansas City, Missouri** with full work rights.
 
 ### 💡 What Makes My Profile Different
 
 - 🧪 **Hands-on labs at Missouri Western State University** · I’ve used Wireshark to inspect traffic between VLANs and Cellebrite UFED Reader to interpret call logs, messages, and image metadata.
-- 🔎 **Independent research** · In my phishing study, a model correctly classified 17 of 20 synthetic emails. One of its mistakes was flagging a legitimate payment receipt.
+- 🔎 **Independent research** · In my phishing study, a model classified 17 of 20 synthetic emails correctly but flagged a legitimate payment receipt as phishing.
 - 🤖 **AI agent security** · I used that false alarm to explore when an email agent should ask for human approval. In my simulation, the agent could open a ticket, but it needed an analyst’s approval to quarantine the receipt.
 
 ---
@@ -77,14 +77,14 @@ Introductory familiarity through coursework and labs.
 ### 🏠 Personal Network Security & Monitoring
 **pfSense · Wazuh · Syslog · Security Onion** · *Ongoing*
 
-I use pfSense as my primary router and firewall to manage traffic between network segments. I forward firewall, DHCP, VPN, and system logs to Wazuh over Syslog. I use the Wazuh dashboard to investigate alerts and Security Onion to review related network traffic.
+I use pfSense to route and filter traffic between network segments. It forwards firewall, DHCP, VPN, and system logs to Wazuh over Syslog. I investigate alerts in Wazuh and review related traffic in Security Onion.
 
 ---
 
 ### 🌐 Network Segmentation Lab
 **pfSense · Wireshark · VLANs**
 
-I separated staff, guest, and administrator traffic in a lab network and checked the firewall rules with Wireshark. In a separate Python model, **all eight connection checks** matched the intended policy. Staff could reach the portal over HTTPS, while guests could not.
+I used VLANs to separate staff, guest, and administrator devices, then inspected traffic between them in Wireshark. In a Python model of the firewall rules, **all eight connection checks** matched the intended policy. Staff could reach the portal over HTTPS, while guests could not.
 
 ---
 
@@ -98,7 +98,7 @@ I compared three alert rules using eight synthetic Windows events. Ignoring a de
 ### 🤖 AI Agent Permissions Lab
 **Python · Access control · Regression tests**
 
-I tested **12 scripted requests** against an email agent’s permission rules. The policy blocked attempts to access an unrelated message and sent requests with a reused approval back for review.
+I tested **12 scripted requests** against an email agent’s permission rules. The policy blocked access to an unrelated message and required a fresh review when the agent tried to reuse an approval.
 
 ---
 
@@ -111,6 +111,6 @@ I used Python to flag **three of five fictional records** for follow-up. One lac
 
 ## 🎯 Current Focus
 
-I’m refining my approach to network monitoring and alert triage. I focus on identifying unusual traffic patterns, verifying alerts against firewall logs, and documenting the evidence behind each investigation.
+I’m refining how I triage network alerts by checking firewall logs for context and documenting which traffic patterns warrant further investigation.
 
 <p align="center"><strong>Open to internships and entry-level roles in network security, security operations, GRC, and AI security</strong></p>
